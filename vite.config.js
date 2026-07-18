@@ -9,7 +9,7 @@ import react from '@vitejs/plugin-react';
 // https://<username>.github.io/ (a "user/organization" page repo), leave it as '/'.
 export default defineConfig({
   plugins: [react()],
-  base: process.env.VITE_BASE_PATH || '/spin-and-win/',
+  base: '/spin-and-win/',
   build: {
     outDir: 'dist',
     sourcemap: false,
