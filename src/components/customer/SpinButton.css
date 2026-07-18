@@ -1,0 +1,49 @@
+.spin-button {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  padding: 1rem 2.5rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  color: #1b1035;
+  background: linear-gradient(135deg, var(--amber-gold-light), var(--amber-gold));
+  box-shadow: 0 10px 30px rgba(255, 182, 39, 0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  animation: sw-pulse 2.2s ease-in-out infinite;
+}
+
+.spin-button:hover:not(:disabled) {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 14px 36px rgba(255, 182, 39, 0.55);
+}
+
+.spin-button:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.spin-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  animation: none;
+}
+
+.spin-button--spinning {
+  animation: none;
+}
+
+@keyframes sw-pulse {
+  0%,
+  100% {
+    box-shadow: 0 10px 30px rgba(255, 182, 39, 0.45);
+  }
+  50% {
+    box-shadow: 0 10px 42px rgba(255, 182, 39, 0.75);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin-button {
+    animation: none;
+  }
+}

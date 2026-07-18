@@ -1,0 +1,100 @@
+.customer-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.75rem;
+  padding: 2.5rem 1.25rem 3rem;
+  background: radial-gradient(circle at 50% 0%, var(--royal-violet) 0%, var(--ink-violet) 65%);
+  overflow: hidden;
+}
+
+.customer-page__stars {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(1.5px 1.5px at 20% 30%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1.5px 1.5px at 75% 15%, rgba(255, 255, 255, 0.4), transparent),
+    radial-gradient(2px 2px at 60% 70%, rgba(255, 255, 255, 0.3), transparent),
+    radial-gradient(1px 1px at 40% 85%, rgba(255, 255, 255, 0.4), transparent),
+    radial-gradient(1.5px 1.5px at 90% 60%, rgba(255, 255, 255, 0.35), transparent);
+  background-repeat: repeat;
+  background-size: 340px 340px;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.customer-page__header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 420px;
+}
+
+.customer-page__logo {
+  height: 48px;
+  margin: 0 auto 0.75rem;
+  object-fit: contain;
+}
+
+.customer-page__header h1 {
+  font-size: clamp(1.8rem, 6vw, 2.5rem);
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.customer-page__header p {
+  color: var(--text-onDark-dim);
+  margin-top: 0.4rem;
+  font-size: 1rem;
+}
+
+.customer-page__controls {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.customer-page__error {
+  color: var(--hot-coral);
+  font-size: 0.9rem;
+  text-align: center;
+  max-width: 320px;
+}
+
+.customer-page__notice {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  max-width: 360px;
+}
+
+.customer-page__footer {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  padding-top: 1.5rem;
+}
+
+.customer-page__admin-link {
+  color: var(--text-onDark-dim);
+  font-size: 0.78rem;
+  text-decoration: none;
+  opacity: 0.6;
+  transition: opacity 0.15s ease;
+}
+
+.customer-page__admin-link:hover {
+  opacity: 1;
+}
